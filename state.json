@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796009539665,
+  "lastOrderTime": 1796010203909,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -130,7 +130,8 @@
     "1796002404765-NVDAUSDT-SELL",
     "1796009258986-SKHYNIXUSDT-SELL",
     "1796009267443-SKHYNIXUSDT-SELL",
-    "1796009539665-SKHYNIXUSDT-SELL"
+    "1796009539665-SKHYNIXUSDT-SELL",
+    "1796010203909-SKHYNIXUSDT-SELL"
   ],
   "barkPending": [
     {
@@ -303,6 +304,15 @@
       "positionSide": "SHORT",
       "executedQty": 165.24,
       "avgPrice": 895.5587847
+    },
+    {
+      "orderTime": 1796010203909,
+      "symbol": "SKHYNIXUSDT",
+      "baseAsset": "SKHYNIX",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 300.57,
+      "avgPrice": 904.0
     }
   ]
 }
