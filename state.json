@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1795849369432,
+  "lastOrderTime": 1796002404765,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -123,7 +123,11 @@
     "1795675360877-牛来USDT-SELL",
     "1795790402228-NVDAUSDT-BUY",
     "1795847997433-KAVAUSDT-BUY",
-    "1795849369432-KAVAUSDT-SELL"
+    "1795849369432-KAVAUSDT-SELL",
+    "1796002399326-NVDAUSDT-SELL",
+    "1796002404761-NVDAUSDT-SELL",
+    "1796002404762-NVDAUSDT-SELL",
+    "1796002404765-NVDAUSDT-SELL"
   ],
   "barkPending": [
     {
@@ -233,6 +237,42 @@
       "positionSide": "LONG",
       "executedQty": 722282.4,
       "avgPrice": 0.0288829
+    },
+    {
+      "orderTime": 1796002399326,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1779.78,
+      "avgPrice": 150.5716827
+    },
+    {
+      "orderTime": 1796002404761,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1500.0,
+      "avgPrice": 150.3402104
+    },
+    {
+      "orderTime": 1796002404762,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 839.36,
+      "avgPrice": 150.3090235
+    },
+    {
+      "orderTime": 1796002404765,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1500.0,
+      "avgPrice": 150.2576894
     }
   ]
 }
