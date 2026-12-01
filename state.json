@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796096089000,
+  "lastOrderTime": 1796096115335,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -145,27 +145,11 @@
     "1796095660079-1000PEPEUSDT-BUY",
     "1796095861829-1000PEPEUSDT-BUY",
     "1796096078840-BTCUSDT-BUY",
-    "1796096089000-BTCUSDT-BUY"
+    "1796096089000-BTCUSDT-BUY",
+    "1796096101178-1000PEPEUSDT-BUY",
+    "1796096115335-BTCUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796002404762,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 839.36,
-      "avgPrice": 150.3090235
-    },
-    {
-      "orderTime": 1796002404765,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 1500.0,
-      "avgPrice": 150.2576894
-    },
     {
       "orderTime": 1796009258986,
       "symbol": "SKHYNIXUSDT",
@@ -327,6 +311,24 @@
       "positionSide": "LONG",
       "executedQty": 19.166,
       "avgPrice": 60421.71539
+    },
+    {
+      "orderTime": 1796096101178,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 13220518.0,
+      "avgPrice": 0.0037838
+    },
+    {
+      "orderTime": 1796096115335,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 18.195,
+      "avgPrice": 60474.1888
     }
   ]
 }
