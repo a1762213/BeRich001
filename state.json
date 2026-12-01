@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796095660079,
+  "lastOrderTime": 1796095861829,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -142,18 +142,10 @@
     "1796094395964-ETHUSDT-BUY",
     "1796095195095-1000PEPEUSDT-BUY",
     "1796095209507-1000PEPEUSDT-BUY",
-    "1796095660079-1000PEPEUSDT-BUY"
+    "1796095660079-1000PEPEUSDT-BUY",
+    "1796095861829-1000PEPEUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1795849369432,
-      "symbol": "KAVAUSDT",
-      "baseAsset": "KAVA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 722282.4,
-      "avgPrice": 0.0288829
-    },
     {
       "orderTime": 1796002399326,
       "symbol": "NVDAUSDT",
@@ -324,6 +316,15 @@
       "positionSide": "LONG",
       "executedQty": 13474909.0,
       "avgPrice": 0.0037107
+    },
+    {
+      "orderTime": 1796095861829,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 13339024.0,
+      "avgPrice": 0.0037496
     }
   ]
 }
