@@ -1,7 +1,6 @@
 {
-  "lastOrderTime": 1796136602532,
+  "lastOrderTime": 1796136607532,
   "notified": [
-    "1796123572532-1000PEPEUSDT-SELL",
     "1796123617532-1000PEPEUSDT-SELL",
     "1796123632532-1000PEPEUSDT-SELL",
     "1796123682532-1000PEPEUSDT-SELL",
@@ -500,18 +499,10 @@
     "1796136587532-1000PEPEUSDT-SELL",
     "1796136592532-1000PEPEUSDT-SELL",
     "1796136597532-1000PEPEUSDT-SELL",
-    "1796136602532-1000PEPEUSDT-SELL"
+    "1796136602532-1000PEPEUSDT-SELL",
+    "1796136607532-1000PEPEUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796136507532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 4642.0,
-      "avgPrice": 0.0035825
-    },
     {
       "orderTime": 1796136512532,
       "symbol": "1000PEPEUSDT",
@@ -682,6 +673,15 @@
       "positionSide": "LONG",
       "executedQty": 5397.0,
       "avgPrice": 0.0036014
+    },
+    {
+      "orderTime": 1796136607532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 3576.0,
+      "avgPrice": 0.0035987
     }
   ]
 }
