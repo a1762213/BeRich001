@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796093442380,
+  "lastOrderTime": 1796093999652,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -136,18 +136,10 @@
     "1796092138983-SKHYNIXUSDT-BUY",
     "1796092338767-SKHYNIXUSDT-BUY",
     "1796092712845-SKHYNIXUSDT-BUY",
-    "1796093442380-SKHYNIXUSDT-BUY"
+    "1796093442380-SKHYNIXUSDT-BUY",
+    "1796093999652-SKHYNIXUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1795626534898,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 337.84,
-      "avgPrice": 143.9717949
-    },
     {
       "orderTime": 1795626545202,
       "symbol": "NVDAUSDT",
@@ -318,6 +310,15 @@
       "positionSide": "SHORT",
       "executedQty": 162.28,
       "avgPrice": 996.2920711
+    },
+    {
+      "orderTime": 1796093999652,
+      "symbol": "SKHYNIXUSDT",
+      "baseAsset": "SKHYNIX",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 183.01,
+      "avgPrice": 1000.5018605
     }
   ]
 }
