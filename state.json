@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796093999652,
+  "lastOrderTime": 1796094358856,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -137,18 +137,10 @@
     "1796092338767-SKHYNIXUSDT-BUY",
     "1796092712845-SKHYNIXUSDT-BUY",
     "1796093442380-SKHYNIXUSDT-BUY",
-    "1796093999652-SKHYNIXUSDT-BUY"
+    "1796093999652-SKHYNIXUSDT-BUY",
+    "1796094358856-ETHUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1795626545202,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 2043.14,
-      "avgPrice": 144.2917571
-    },
     {
       "orderTime": 1795650989796,
       "symbol": "牛来USDT",
@@ -319,6 +311,15 @@
       "positionSide": "SHORT",
       "executedQty": 183.01,
       "avgPrice": 1000.5018605
+    },
+    {
+      "orderTime": 1796094358856,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 730.223,
+      "avgPrice": 1691.89939
     }
   ]
 }
