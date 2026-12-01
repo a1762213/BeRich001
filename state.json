@@ -1,5 +1,5 @@
 {
-  "lastOrderTime": 1796109642531,
+  "lastOrderTime": 1796109672532,
   "notified": [
     "1794415351842-ZECUSDT-SELL",
     "1794514177788-SPCXUSDT-SELL",
@@ -327,36 +327,12 @@
     "1796109597533-1000PEPEUSDT-SELL",
     "1796109602532-1000PEPEUSDT-SELL",
     "1796109607533-1000PEPEUSDT-SELL",
-    "1796109642531-1000PEPEUSDT-SELL"
+    "1796109642531-1000PEPEUSDT-SELL",
+    "1796109642532-1000PEPEUSDT-SELL",
+    "1796109667532-1000PEPEUSDT-SELL",
+    "1796109672532-1000PEPEUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796109067531,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 106609.0,
-      "avgPrice": 0.0036831
-    },
-    {
-      "orderTime": 1796109137532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 92362.0,
-      "avgPrice": 0.0036775
-    },
-    {
-      "orderTime": 1796109197532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 45510.0,
-      "avgPrice": 0.0036863
-    },
     {
       "orderTime": 1796109217532,
       "symbol": "1000PEPEUSDT",
@@ -509,6 +485,33 @@
       "positionSide": "LONG",
       "executedQty": 9602.0,
       "avgPrice": 0.0036753
+    },
+    {
+      "orderTime": 1796109642532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 7326.0,
+      "avgPrice": 0.0036764
+    },
+    {
+      "orderTime": 1796109667532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 8729.0,
+      "avgPrice": 0.0036762
+    },
+    {
+      "orderTime": 1796109672532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 5146.0,
+      "avgPrice": 0.0036787
     }
   ]
 }
