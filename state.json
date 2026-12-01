@@ -1,9 +1,6 @@
 {
-  "lastOrderTime": 1796117222532,
+  "lastOrderTime": 1796117282532,
   "notified": [
-    "1795626485307-NVDAUSDT-BUY",
-    "1795626492643-NVDAUSDT-BUY",
-    "1795626499993-NVDAUSDT-BUY",
     "1795626510070-NVDAUSDT-BUY",
     "1795626520236-NVDAUSDT-BUY",
     "1795626534898-NVDAUSDT-BUY",
@@ -500,36 +497,12 @@
     "1796117062533-1000PEPEUSDT-SELL",
     "1796117132532-1000PEPEUSDT-SELL",
     "1796117192532-1000PEPEUSDT-SELL",
-    "1796117222532-1000PEPEUSDT-SELL"
+    "1796117222532-1000PEPEUSDT-SELL",
+    "1796117227532-1000PEPEUSDT-SELL",
+    "1796117247532-1000PEPEUSDT-SELL",
+    "1796117282532-1000PEPEUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796116592532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 7603.0,
-      "avgPrice": 0.0036746
-    },
-    {
-      "orderTime": 1796116597532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 4017.0,
-      "avgPrice": 0.0036745
-    },
-    {
-      "orderTime": 1796116602532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 7574.0,
-      "avgPrice": 0.0036725
-    },
     {
       "orderTime": 1796116612532,
       "symbol": "1000PEPEUSDT",
@@ -682,6 +655,33 @@
       "positionSide": "LONG",
       "executedQty": 72774.0,
       "avgPrice": 0.0036564
+    },
+    {
+      "orderTime": 1796117227532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 4126.0,
+      "avgPrice": 0.0036581
+    },
+    {
+      "orderTime": 1796117247532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 7404.0,
+      "avgPrice": 0.0036621
+    },
+    {
+      "orderTime": 1796117282532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 60563.0,
+      "avgPrice": 0.003657
     }
   ]
 }
