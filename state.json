@@ -151,15 +151,6 @@
   ],
   "barkPending": [
     {
-      "orderTime": 1796009267443,
-      "symbol": "SKHYNIXUSDT",
-      "baseAsset": "SKHYNIX",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 222.41,
-      "avgPrice": 899.048902
-    },
-    {
       "orderTime": 1796009539665,
       "symbol": "SKHYNIXUSDT",
       "baseAsset": "SKHYNIX",
@@ -329,6 +320,15 @@
       "positionSide": "LONG",
       "executedQty": 96114.0,
       "avgPrice": 0.0037847
+    },
+    {
+      "orderTime": 1796104202532,
+      "symbol": "1000PEPEUSDT",
+      "baseAsset": "1000PEPE",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 10901.0,
+      "avgPrice": 0.0037755
     }
   ]
 }
