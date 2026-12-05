@@ -1,7 +1,6 @@
 {
-  "lastOrderTime": 1796417947592,
+  "lastOrderTime": 1796429845365,
   "notified": [
-    "1796128777532-1000PEPEUSDT-SELL",
     "1796128812532-1000PEPEUSDT-SELL",
     "1796128817532-1000PEPEUSDT-SELL",
     "1796128862532-1000PEPEUSDT-SELL",
@@ -500,18 +499,10 @@
     "1796146463168-ANTUSDT-SELL",
     "1796221929862-ANTUSDT-SELL",
     "1796221938442-ANTUSDT-SELL",
-    "1796417947592-ANTUSDT-BUY"
+    "1796417947592-ANTUSDT-BUY",
+    "1796429845365-BTCUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796139137532,
-      "symbol": "1000PEPEUSDT",
-      "baseAsset": "1000PEPE",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2854.0,
-      "avgPrice": 0.0035397
-    },
     {
       "orderTime": 1796139142546,
       "symbol": "1000PEPEUSDT",
@@ -682,6 +673,15 @@
       "positionSide": "SHORT",
       "executedQty": 4482.78,
       "avgPrice": 125.9343321
+    },
+    {
+      "orderTime": 1796429845365,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 16.591,
+      "avgPrice": 45210.17603
     }
   ]
 }
