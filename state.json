@@ -1,8 +1,6 @@
 {
-  "lastOrderTime": 1796532189110,
+  "lastOrderTime": 1796605382801,
   "notified": [
-    "1796129307532-1000PEPEUSDT-SELL",
-    "1796129312532-1000PEPEUSDT-SELL",
     "1796129317532-1000PEPEUSDT-SELL",
     "1796129327532-1000PEPEUSDT-SELL",
     "1796129372532-1000PEPEUSDT-SELL",
@@ -500,27 +498,11 @@
     "1796527350662-ETHUSDT-BUY",
     "1796527378451-ETHUSDT-BUY",
     "1796532185886-BTCUSDT-BUY",
-    "1796532189110-BTCUSDT-BUY"
+    "1796532189110-BTCUSDT-BUY",
+    "1796605379364-BTCUSDT-SELL",
+    "1796605382801-ETHUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796145761220,
-      "symbol": "ANTUSDT",
-      "baseAsset": "ANT",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 455.33,
-      "avgPrice": 109.8081288
-    },
-    {
-      "orderTime": 1796146313038,
-      "symbol": "ANTUSDT",
-      "baseAsset": "ANT",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 449.51,
-      "avgPrice": 111.2549206
-    },
     {
       "orderTime": 1796146463168,
       "symbol": "ANTUSDT",
@@ -682,6 +664,24 @@
       "positionSide": "LONG",
       "executedQty": 24.554,
       "avgPrice": 43999.10665
+    },
+    {
+      "orderTime": 1796605379364,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 24.584,
+      "avgPrice": 45972.98737
+    },
+    {
+      "orderTime": 1796605382801,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1153.484,
+      "avgPrice": 1424.65743
     }
   ]
 }
