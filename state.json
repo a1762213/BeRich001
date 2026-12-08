@@ -1,9 +1,6 @@
 {
-  "lastOrderTime": 1796697245589,
+  "lastOrderTime": 1796740655917,
   "notified": [
-    "1796129792532-1000PEPEUSDT-SELL",
-    "1796129872532-1000PEPEUSDT-SELL",
-    "1796129922532-1000PEPEUSDT-SELL",
     "1796129987532-1000PEPEUSDT-SELL",
     "1796130052532-1000PEPEUSDT-SELL",
     "1796130117532-1000PEPEUSDT-SELL",
@@ -500,36 +497,12 @@
     "1796657917197-BTCUSDT-BUY",
     "1796657926252-BTCUSDT-BUY",
     "1796697243217-XAUUSDT-BUY",
-    "1796697245589-XAUUSDT-BUY"
+    "1796697245589-XAUUSDT-BUY",
+    "1796740626773-NVDAUSDT-BUY",
+    "1796740638330-NVDAUSDT-BUY",
+    "1796740655917-NVDAUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796527378451,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 789.32,
-      "avgPrice": 1394.48085
-    },
-    {
-      "orderTime": 1796532185886,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 24.614,
-      "avgPrice": 43945.52019
-    },
-    {
-      "orderTime": 1796532189110,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 24.554,
-      "avgPrice": 43999.10665
-    },
     {
       "orderTime": 1796605379364,
       "symbol": "BTCUSDT",
@@ -682,6 +655,33 @@
       "positionSide": "SHORT",
       "executedQty": 825.472,
       "avgPrice": 3791.60208
+    },
+    {
+      "orderTime": 1796740626773,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 9728.07,
+      "avgPrice": 132.6130419
+    },
+    {
+      "orderTime": 1796740638330,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 9763.38,
+      "avgPrice": 132.6987359
+    },
+    {
+      "orderTime": 1796740655917,
+      "symbol": "NVDAUSDT",
+      "baseAsset": "NVDA",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 9521.83,
+      "avgPrice": 132.9379696
     }
   ]
 }
