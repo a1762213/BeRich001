@@ -1,9 +1,6 @@
 {
-  "lastOrderTime": 1796953899947,
+  "lastOrderTime": 1796999893329,
   "notified": [
-    "1796130732532-1000PEPEUSDT-SELL",
-    "1796130777535-1000PEPEUSDT-SELL",
-    "1796130857532-1000PEPEUSDT-SELL",
     "1796130902532-1000PEPEUSDT-SELL",
     "1796130972536-1000PEPEUSDT-SELL",
     "1796130982532-1000PEPEUSDT-SELL",
@@ -500,36 +497,12 @@
     "1796953890984-NVDAUSDT-SELL",
     "1796953893868-NVDAUSDT-SELL",
     "1796953897461-NVDAUSDT-SELL",
-    "1796953899947-NVDAUSDT-SELL"
+    "1796953899947-NVDAUSDT-SELL",
+    "1796999838551-ANTUSDT-SELL",
+    "1796999875273-ANTUSDT-SELL",
+    "1796999893329-ANTUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796657926252,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 60.312,
-      "avgPrice": 47944.40686
-    },
-    {
-      "orderTime": 1796697243217,
-      "symbol": "XAUUSDT",
-      "baseAsset": "XAU",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 825.471,
-      "avgPrice": 3790.93319
-    },
-    {
-      "orderTime": 1796697245589,
-      "symbol": "XAUUSDT",
-      "baseAsset": "XAU",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 825.472,
-      "avgPrice": 3791.60208
-    },
     {
       "orderTime": 1796740626773,
       "symbol": "NVDAUSDT",
@@ -682,6 +655,33 @@
       "positionSide": "LONG",
       "executedQty": 683.88,
       "avgPrice": 123.2409234
+    },
+    {
+      "orderTime": 1796999838551,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 4337.64,
+      "avgPrice": 115.2872187
+    },
+    {
+      "orderTime": 1796999875273,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 4334.25,
+      "avgPrice": 115.2368895
+    },
+    {
+      "orderTime": 1796999893329,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 4342.53,
+      "avgPrice": 114.9736894
     }
   ]
 }
