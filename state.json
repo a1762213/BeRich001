@@ -1,7 +1,6 @@
 {
-  "lastOrderTime": 1796999893329,
+  "lastOrderTime": 1796999902928,
   "notified": [
-    "1796130902532-1000PEPEUSDT-SELL",
     "1796130972536-1000PEPEUSDT-SELL",
     "1796130982532-1000PEPEUSDT-SELL",
     "1796130987532-1000PEPEUSDT-SELL",
@@ -500,18 +499,10 @@
     "1796953899947-NVDAUSDT-SELL",
     "1796999838551-ANTUSDT-SELL",
     "1796999875273-ANTUSDT-SELL",
-    "1796999893329-ANTUSDT-SELL"
+    "1796999893329-ANTUSDT-SELL",
+    "1796999902928-ANTUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796740626773,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 9728.07,
-      "avgPrice": 132.6130419
-    },
     {
       "orderTime": 1796740638330,
       "symbol": "NVDAUSDT",
@@ -682,6 +673,15 @@
       "positionSide": "SHORT",
       "executedQty": 4342.53,
       "avgPrice": 114.9736894
+    },
+    {
+      "orderTime": 1796999902928,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 4355.4,
+      "avgPrice": 114.6720116
     }
   ]
 }
