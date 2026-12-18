@@ -1,11 +1,6 @@
 {
-  "lastOrderTime": 1797001522559,
+  "lastOrderTime": 1797621358668,
   "notified": [
-    "1796130987532-1000PEPEUSDT-SELL",
-    "1796130992532-1000PEPEUSDT-SELL",
-    "1796131007532-1000PEPEUSDT-SELL",
-    "1796131012532-1000PEPEUSDT-SELL",
-    "1796131022532-1000PEPEUSDT-SELL",
     "1796131027532-1000PEPEUSDT-SELL",
     "1796131032532-1000PEPEUSDT-SELL",
     "1796131037532-1000PEPEUSDT-SELL",
@@ -500,54 +495,14 @@
     "1796999893329-ANTUSDT-SELL",
     "1796999902928-ANTUSDT-SELL",
     "1797001517490-ANTUSDT-SELL",
-    "1797001522559-ANTUSDT-SELL"
+    "1797001522559-ANTUSDT-SELL",
+    "1797617742906-ANTUSDT-BUY",
+    "1797618955620-ANTUSDT-BUY",
+    "1797618965315-ANTUSDT-BUY",
+    "1797621270789-ETHUSDT-SELL",
+    "1797621358668-ETHUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796953852167,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2901.32,
-      "avgPrice": 123.7357626
-    },
-    {
-      "orderTime": 1796953860069,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2611.19,
-      "avgPrice": 123.7400619
-    },
-    {
-      "orderTime": 1796953863909,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2350.07,
-      "avgPrice": 123.6353247
-    },
-    {
-      "orderTime": 1796953866789,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2538.08,
-      "avgPrice": 123.6249868
-    },
-    {
-      "orderTime": 1796953873003,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 2419.64,
-      "avgPrice": 123.5505291
-    },
     {
       "orderTime": 1796953876222,
       "symbol": "NVDAUSDT",
@@ -682,6 +637,51 @@
       "positionSide": "SHORT",
       "executedQty": 3721.99,
       "avgPrice": 117.7952462
+    },
+    {
+      "orderTime": 1797617742906,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 6172.09,
+      "avgPrice": 144.6452578
+    },
+    {
+      "orderTime": 1797618955620,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 9258.14,
+      "avgPrice": 145.5152256
+    },
+    {
+      "orderTime": 1797618965315,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 9258.14,
+      "avgPrice": 145.6107956
+    },
+    {
+      "orderTime": 1797621270789,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 3225.242,
+      "avgPrice": 1499.89969
+    },
+    {
+      "orderTime": 1797621358668,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 3200.776,
+      "avgPrice": 1500.0
     }
   ]
 }
