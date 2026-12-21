@@ -1,9 +1,6 @@
 {
-  "lastOrderTime": 1797621358668,
+  "lastOrderTime": 1797886976950,
   "notified": [
-    "1796131027532-1000PEPEUSDT-SELL",
-    "1796131032532-1000PEPEUSDT-SELL",
-    "1796131037532-1000PEPEUSDT-SELL",
     "1796131072532-1000PEPEUSDT-SELL",
     "1796131097532-1000PEPEUSDT-SELL",
     "1796131102533-1000PEPEUSDT-SELL",
@@ -500,36 +497,12 @@
     "1797618955620-ANTUSDT-BUY",
     "1797618965315-ANTUSDT-BUY",
     "1797621270789-ETHUSDT-SELL",
-    "1797621358668-ETHUSDT-SELL"
+    "1797621358668-ETHUSDT-SELL",
+    "1797886970975-ETHUSDT-BUY",
+    "1797886974968-ETHUSDT-BUY",
+    "1797886976950-ETHUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1796953876222,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 1781.22,
-      "avgPrice": 123.4764279
-    },
-    {
-      "orderTime": 1796953879489,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 917.04,
-      "avgPrice": 123.3482116
-    },
-    {
-      "orderTime": 1796953882299,
-      "symbol": "NVDAUSDT",
-      "baseAsset": "NVDA",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 1504.58,
-      "avgPrice": 123.2384966
-    },
     {
       "orderTime": 1796953884880,
       "symbol": "NVDAUSDT",
@@ -682,6 +655,33 @@
       "positionSide": "SHORT",
       "executedQty": 3200.776,
       "avgPrice": 1500.0
+    },
+    {
+      "orderTime": 1797886970975,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 1606.504,
+      "avgPrice": 1471.04189
+    },
+    {
+      "orderTime": 1797886974968,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 1494.049,
+      "avgPrice": 1473.69403
+    },
+    {
+      "orderTime": 1797886976950,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 1000.0,
+      "avgPrice": 1474.74257
     }
   ]
 }
