@@ -1,9 +1,6 @@
 {
-  "lastOrderTime": 1798046664372,
+  "lastOrderTime": 1798134821628,
   "notified": [
-    "1796131147532-1000PEPEUSDT-SELL",
-    "1796131152532-1000PEPEUSDT-SELL",
-    "1796131157532-1000PEPEUSDT-SELL",
     "1796131167532-1000PEPEUSDT-SELL",
     "1796131167533-1000PEPEUSDT-SELL",
     "1796131172532-1000PEPEUSDT-SELL",
@@ -500,36 +497,12 @@
     "1798043825925-ETHUSDT-BUY",
     "1798043867300-ETHUSDT-BUY",
     "1798043884180-ETHUSDT-BUY",
-    "1798046664372-ETHUSDT-BUY"
+    "1798046664372-ETHUSDT-BUY",
+    "1798134821617-ETHUSDT-SELL",
+    "1798134821620-ETHUSDT-SELL",
+    "1798134821628-ETHUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1797001522559,
-      "symbol": "ANTUSDT",
-      "baseAsset": "ANT",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 3721.99,
-      "avgPrice": 117.7952462
-    },
-    {
-      "orderTime": 1797617742906,
-      "symbol": "ANTUSDT",
-      "baseAsset": "ANT",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 6172.09,
-      "avgPrice": 144.6452578
-    },
-    {
-      "orderTime": 1797618955620,
-      "symbol": "ANTUSDT",
-      "baseAsset": "ANT",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 9258.14,
-      "avgPrice": 145.5152256
-    },
     {
       "orderTime": 1797618965315,
       "symbol": "ANTUSDT",
@@ -682,6 +655,33 @@
       "positionSide": "LONG",
       "executedQty": 66.225,
       "avgPrice": 1508.61
+    },
+    {
+      "orderTime": 1798134821617,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1000.0,
+      "avgPrice": 1569.5169
+    },
+    {
+      "orderTime": 1798134821620,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 203.633,
+      "avgPrice": 1567.83464
+    },
+    {
+      "orderTime": 1798134821628,
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1000.0,
+      "avgPrice": 1567.66461
     }
   ]
 }
