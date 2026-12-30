@@ -1,14 +1,6 @@
 {
-  "lastOrderTime": 1798608862812,
+  "lastOrderTime": 1798645411699,
   "notified": [
-    "1796131602532-1000PEPEUSDT-SELL",
-    "1796131672532-1000PEPEUSDT-SELL",
-    "1796131757532-1000PEPEUSDT-SELL",
-    "1796131802532-1000PEPEUSDT-SELL",
-    "1796131877532-1000PEPEUSDT-SELL",
-    "1796131932533-1000PEPEUSDT-SELL",
-    "1796131997532-1000PEPEUSDT-SELL",
-    "1796132032532-1000PEPEUSDT-SELL",
     "1796132102532-1000PEPEUSDT-SELL",
     "1796132177532-1000PEPEUSDT-SELL",
     "1796132217532-1000PEPEUSDT-SELL",
@@ -500,81 +492,17 @@
     "1798607372453-ZECUSDT-BUY",
     "1798607580873-ZECUSDT-BUY",
     "1798608595357-ZECUSDT-BUY",
-    "1798608862812-ZECUSDT-BUY"
+    "1798608862812-ZECUSDT-BUY",
+    "1798617874837-ZECUSDT-BUY",
+    "1798625086099-ZECUSDT-BUY",
+    "1798630303145-ZECUSDT-BUY",
+    "1798645327128-ZECUSDT-SELL",
+    "1798645385462-ZECUSDT-SELL",
+    "1798645390362-ZECUSDT-SELL",
+    "1798645403474-ANTUSDT-SELL",
+    "1798645411699-ANTUSDT-SELL"
   ],
   "barkPending": [
-    {
-      "orderTime": 1798043867300,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 1043.754,
-      "avgPrice": 1505.00787
-    },
-    {
-      "orderTime": 1798043884180,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 1027.539,
-      "avgPrice": 1505.61
-    },
-    {
-      "orderTime": 1798046664372,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 66.225,
-      "avgPrice": 1508.61
-    },
-    {
-      "orderTime": 1798134821617,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 1000.0,
-      "avgPrice": 1569.5169
-    },
-    {
-      "orderTime": 1798134821620,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 203.633,
-      "avgPrice": 1567.83464
-    },
-    {
-      "orderTime": 1798134821628,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "SELL",
-      "positionSide": "LONG",
-      "executedQty": 1000.0,
-      "avgPrice": 1567.66461
-    },
-    {
-      "orderTime": 1798366258891,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 76.119,
-      "avgPrice": 49660.87418
-    },
-    {
-      "orderTime": 1798366262066,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 76.208,
-      "avgPrice": 49598.45119
-    },
     {
       "orderTime": 1798369707726,
       "symbol": "BTCUSDT",
@@ -682,6 +610,78 @@
       "positionSide": "LONG",
       "executedQty": 521.779,
       "avgPrice": 930.0
+    },
+    {
+      "orderTime": 1798617874837,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 35.312,
+      "avgPrice": 952.37445
+    },
+    {
+      "orderTime": 1798625086099,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 534.479,
+      "avgPrice": 934.97547
+    },
+    {
+      "orderTime": 1798630303145,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 527.053,
+      "avgPrice": 948.67
+    },
+    {
+      "orderTime": 1798645327128,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 769.047,
+      "avgPrice": 947.40009
+    },
+    {
+      "orderTime": 1798645385462,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1217.659,
+      "avgPrice": 944.90132
+    },
+    {
+      "orderTime": 1798645390362,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "SELL",
+      "positionSide": "LONG",
+      "executedQty": 1217.659,
+      "avgPrice": 938.89668
+    },
+    {
+      "orderTime": 1798645403474,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 6679.11,
+      "avgPrice": 149.78
+    },
+    {
+      "orderTime": 1798645411699,
+      "symbol": "ANTUSDT",
+      "baseAsset": "ANT",
+      "side": "SELL",
+      "positionSide": "SHORT",
+      "executedQty": 6704.63,
+      "avgPrice": 149.47
     }
   ]
 }
