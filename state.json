@@ -1,15 +1,6 @@
 {
-  "lastOrderTime": 1798374345987,
+  "lastOrderTime": 1798608862812,
   "notified": [
-    "1796131202532-1000PEPEUSDT-SELL",
-    "1796131207532-1000PEPEUSDT-SELL",
-    "1796131227532-1000PEPEUSDT-SELL",
-    "1796131242532-1000PEPEUSDT-SELL",
-    "1796131292533-1000PEPEUSDT-SELL",
-    "1796131352535-1000PEPEUSDT-SELL",
-    "1796131422532-1000PEPEUSDT-SELL",
-    "1796131492532-1000PEPEUSDT-SELL",
-    "1796131547532-1000PEPEUSDT-SELL",
     "1796131602532-1000PEPEUSDT-SELL",
     "1796131672532-1000PEPEUSDT-SELL",
     "1796131757532-1000PEPEUSDT-SELL",
@@ -500,90 +491,18 @@
     "1798366262066-BTCUSDT-SELL",
     "1798369707726-BTCUSDT-SELL",
     "1798374335786-BTCUSDT-SELL",
-    "1798374345987-BTCUSDT-SELL"
+    "1798374345987-BTCUSDT-SELL",
+    "1798607252266-BTCUSDT-BUY",
+    "1798607252267-BTCUSDT-BUY",
+    "1798607252270-BTCUSDT-BUY",
+    "1798607252273-BTCUSDT-BUY",
+    "1798607252274-BTCUSDT-BUY",
+    "1798607372453-ZECUSDT-BUY",
+    "1798607580873-ZECUSDT-BUY",
+    "1798608595357-ZECUSDT-BUY",
+    "1798608862812-ZECUSDT-BUY"
   ],
   "barkPending": [
-    {
-      "orderTime": 1797886976950,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 1000.0,
-      "avgPrice": 1474.74257
-    },
-    {
-      "orderTime": 1797996352211,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 119.743,
-      "avgPrice": 47069.67166
-    },
-    {
-      "orderTime": 1797996365984,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "SELL",
-      "positionSide": "SHORT",
-      "executedQty": 123.231,
-      "avgPrice": 46988.14496
-    },
-    {
-      "orderTime": 1798041131319,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 60.0,
-      "avgPrice": 46573.91732
-    },
-    {
-      "orderTime": 1798041131323,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 60.0,
-      "avgPrice": 46597.37955
-    },
-    {
-      "orderTime": 1798041131324,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 60.0,
-      "avgPrice": 46623.79361
-    },
-    {
-      "orderTime": 1798041131325,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 2.974,
-      "avgPrice": 46630.06271
-    },
-    {
-      "orderTime": 1798041131332,
-      "symbol": "BTCUSDT",
-      "baseAsset": "BTC",
-      "side": "BUY",
-      "positionSide": "SHORT",
-      "executedQty": 60.0,
-      "avgPrice": 46625.957
-    },
-    {
-      "orderTime": 1798043825925,
-      "symbol": "ETHUSDT",
-      "baseAsset": "ETH",
-      "side": "BUY",
-      "positionSide": "LONG",
-      "executedQty": 2066.115,
-      "avgPrice": 1503.79423
-    },
     {
       "orderTime": 1798043867300,
       "symbol": "ETHUSDT",
@@ -682,6 +601,87 @@
       "positionSide": "SHORT",
       "executedQty": 71.179,
       "avgPrice": 49761.90644
+    },
+    {
+      "orderTime": 1798607252266,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 60.0,
+      "avgPrice": 48231.0816
+    },
+    {
+      "orderTime": 1798607252267,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 60.0,
+      "avgPrice": 48244.56838
+    },
+    {
+      "orderTime": 1798607252270,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 60.0,
+      "avgPrice": 48249.89293
+    },
+    {
+      "orderTime": 1798607252273,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 57.217,
+      "avgPrice": 48249.67562
+    },
+    {
+      "orderTime": 1798607252274,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "side": "BUY",
+      "positionSide": "SHORT",
+      "executedQty": 60.0,
+      "avgPrice": 48249.97089
+    },
+    {
+      "orderTime": 1798607372453,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 558.659,
+      "avgPrice": 894.76399
+    },
+    {
+      "orderTime": 1798607580873,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 488.986,
+      "avgPrice": 907.38649
+    },
+    {
+      "orderTime": 1798608595357,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 538.097,
+      "avgPrice": 929.3
+    },
+    {
+      "orderTime": 1798608862812,
+      "symbol": "ZECUSDT",
+      "baseAsset": "ZEC",
+      "side": "BUY",
+      "positionSide": "LONG",
+      "executedQty": 521.779,
+      "avgPrice": 930.0
     }
   ]
 }
